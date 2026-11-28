@@ -102,10 +102,10 @@ footer { height: calc(60 * var(--u)); display: grid; grid-template-columns: calc
 
 @media (hover: hover) and (pointer: fine) {
   html {
-    --portfolio-cursor: url("assets/cursor-idle.svg") 36 14, auto;
+    --portfolio-cursor: url("assets/cursor-idle.svg?v=half") 18 7, auto;
   }
   html.cursor-pressed {
-    --portfolio-cursor: url("assets/cursor-pressed.svg") 36 14, auto;
+    --portfolio-cursor: url("assets/cursor-pressed.svg?v=half") 18 7, auto;
   }
   html, body, body * { cursor: var(--portfolio-cursor); }
 }
