@@ -99,3 +99,13 @@ footer { height: calc(60 * var(--u)); display: grid; grid-template-columns: calc
   footer { height: auto; padding-bottom: 20px; grid-template-columns: auto 1fr auto; gap: 12px; font-size: 16px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+@media (hover: hover) and (pointer: fine) {
+  html {
+    --portfolio-cursor: url("assets/cursor-idle.svg") 36 14, auto;
+  }
+  html.cursor-pressed {
+    --portfolio-cursor: url("assets/cursor-pressed.svg") 36 14, auto;
+  }
+  html, body, body * { cursor: var(--portfolio-cursor); }
+}

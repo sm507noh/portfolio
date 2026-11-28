@@ -25,3 +25,20 @@ if (floatingMask) {
     mask.setAttribute('aria-pressed', String(active));
   });
 }
+
+function releaseCursor() {
+  document.documentElement.classList.remove('cursor-pressed');
+}
+
+window.addEventListener('pointerdown', event => {
+  if (event.pointerType === 'mouse' && event.button === 0) {
+    document.documentElement.classList.add('cursor-pressed');
+  }
+});
+window.addEventListener('pointerup', releaseCursor);
+window.addEventListener('pointercancel', releaseCursor);
+window.addEventListener('blur', releaseCursor);
+document.documentElement.addEventListener('pointerleave', releaseCursor);
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) releaseCursor();
+});
