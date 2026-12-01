@@ -17,12 +17,14 @@ for (const link of document.querySelectorAll('.header a')) {
 }
 
 const floatingMask = overlay && createFloatingCircleMask(overlay);
-if (floatingMask) {
+if (floatingMask && mask) {
   mask.addEventListener('click', () => {
     const active = mask.getAttribute('aria-pressed') === 'false';
     if (active) floatingMask.start();
     else floatingMask.stop();
     mask.setAttribute('aria-pressed', String(active));
+    mask.textContent = active ? 'on' : 'off';
+    mask.setAttribute('aria-label', active ? '마스크 모드 끄기' : '마스크 모드 켜기');
   });
 }
 
