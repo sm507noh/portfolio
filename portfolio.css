@@ -3,7 +3,7 @@
 .redesign body{background:#f7f7f7;font-family:Satoshi,"Apple SD Gothic Neo",sans-serif;font-size:calc(16 * var(--u));letter-spacing:-.02em}
 .redesign main{padding-top:0}
 .redesign section{scroll-margin-top:calc(90 * var(--u))}
-.redesign .header{height:calc(60 * var(--u));align-items:flex-end;padding-bottom:calc(2 * var(--u));background:transparent;font-style:normal}
+.redesign .header{height:calc(60 * var(--u));align-items:flex-end;padding-bottom:calc(2 * var(--u));background:transparent url('assets/latest/4d8ec.png') center top / 100% 100% no-repeat;font-style:normal}
 .redesign .identity,.redesign .mask{font:700 calc(26 * var(--u))/1.38 Reatic,sans-serif}
 .redesign .identity{letter-spacing:.04em}
 .redesign .header nav{left:calc(970 * var(--u));grid-template-columns:repeat(3,calc(155 * var(--u)));font-size:calc(16 * var(--u));font-weight:400;letter-spacing:-.02em}
