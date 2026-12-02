@@ -1,9 +1,1058 @@
-<!doctype html><html lang="ko" class="redesign project-page fica-page"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="FICA — 소방관 전용 AI 파트너 서비스"><title>FICA — Noh Seungmin</title><link rel="stylesheet" href="style.css?v=20261202"><link rel="stylesheet" href="portfolio.css?v=20261202"><link rel="stylesheet" href="project.css?v=20261202"><script src="floating-circle-mask.js?v=rounder-cluster-96" defer></script><script src="script.js?v=20261202" defer></script></head><body><header class="header"><a class="identity" href="index.html#home">Noh</a><nav aria-label="포트폴리오"><a href="index.html#about">ABOUT</a><a href="index.html#work">WORKS</a><a href="index.html#contact">CONTACT</a></nav><button class="mask" type="button" aria-label="마스크 모드" aria-pressed="false">off</button></header><main class="project-main">
+<!doctype html><html lang="ko" class="redesign project-page fica-page"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="FICA — 소방관 전용 AI 파트너 서비스"><title>FICA — Noh Seungmin</title><link rel="stylesheet" href="style.css?v=20261202"><link rel="stylesheet" href="portfolio.css?v=20261202"><link rel="stylesheet" href="project.css?v=20261202"><link rel="stylesheet" href="fica.css?v=20261202b"><script src="floating-circle-mask.js?v=rounder-cluster-96" defer></script><script src="script.js?v=20261202" defer></script><script src="fica.js?v=20261202b" defer></script></head><body><header class="header"><a class="identity" href="index.html#home">Noh</a><nav aria-label="포트폴리오"><a href="index.html#work">WORKS</a><a href="index.html#about">ABOUT</a><a href="index.html#contact">CONTACT</a></nav><button class="mask" type="button" aria-label="마스크 모드" aria-pressed="false">off</button></header><main class="project-main fica-main">
 <section class="project-intro"><div class="project-title"><a href="index.html#work" class="project-back">(04)</a><h1>FICA</h1><p>현장의 불확실성을 완벽하게 제거하는<br>소방관 전용 AI 파트너 서비스</p></div><dl class="project-meta"><div><dt>Duration</dt><dd>2026.03 - 06</dd></div><div><dt>Project Type</dt><dd>3인</dd></div><div><dt>Role</dt><dd>Service Planning / UI Design</dd></div><div><dt>Contribution</dt><dd>40%</dd></div><div><dt>Category</dt><dd>UX/UI</dd></div><div><dt>Deliverables</dt><dd>Tablet Dashboard / Web UI / AR HUD / Video Script</dd></div></dl></section>
-<figure class="fica-wide"><img src="assets/latest/fica-hero.jpg" alt="FICA 소방관 AI 파트너 서비스 키비주얼"></figure><section class="project-overview"><h2>( Overview )</h2><p>FICA(피카)는 현장 진입 전부터 복귀 후 회복까지 소방대원과 지휘관의 업무를 지원하는 AI 서비스입니다. 대원은 먼저 진입한 로봇이 수집한 정보를 바탕으로 AR 고글에서 이동 경로와 위험 지점을 확인하고, 지휘관은 태블릿에서 현장 상황과 대원의 상태를 함께 살핍니다. 복귀 후에는 AI가 무전과 현장 기록을 바탕으로 보고서 초안을 작성해, 대원이 행정 업무에 들이는 시간을 줄이고 회복에 집중할 수 있도록 설계했습니다.</p></section>
-<figure class="fica-wide"><img src="assets/latest/fica-components.jpg" alt="대원 상태와 보고서 생성을 보여주는 FICA UI" loading="lazy"></figure>
-<section class="project-overview fica-research"><h2>( RESEARCH )</h2><p>소방관을 위한 통합 서비스를 제안하고, 소방공무원 정신건강 실태조사에서 대원들이 겪는 심리적 불안에 주목했습니다. 팀은 현장 상황을 충분히 알기 어려울 때 판단의 부담도 커질 수 있다고 보았습니다. 이 가설을 바탕으로 현직 소방관과 비대면 인터뷰를 진행했습니다. 인터뷰에서 지휘관은 현장에 진입한 대원의 상태를 파악하기 어렵고, 대원은 제한된 정보로 눈앞의 상황을 판단해야 한다는 점을 확인했습니다. 팀은 지휘관이 대원의 상태를 살피고, 대원이 현장의 이동 경로와 위험 지점을 확인할 수 있도록 FICA를 기획했습니다. 저는 인터뷰를 바탕으로 지휘관과 대원의 페르소나를 작성하고, 현장 대응부터 복귀·회복과 다음 투입까지의 과정을 사용자 여정지도로 정리했습니다. 이를 바탕으로 역할별로 필요한 정보를 어디에서 확인할 수 있을지 태블릿 메뉴 구조도와 사용자 흐름도로 구체화했습니다.</p></section>
-<figure class="fica-wide"><img src="assets/latest/fica-tablet.jpg" alt="FICA 지휘관용 태블릿 대시보드" loading="lazy"></figure>
-<section class="dashboard-story"><p>( RESEARCH )</p><div><h2>지휘관이 대원별 상태를 한눈에 구분할 수 있도록 대시보드를 설계했습니다.</h2><p>제가 맡은 태블릿 메인 대시보드에서는 지휘관이 여러 대원의 상태를 빠르게 훑어볼 수 있도록 정보를 항목별 카드로 묶었습니다. 각 카드의 제목을 세부 수치보다 크게 배치해 필요한 항목을 먼저 찾고, 그 안에서 수치와 그래프를 읽을 수 있도록 했습니다. 어두운 배경에는 레몬 옐로우를 강조색으로 적용했습니다. 대원별 상태는 초록·노랑·빨강으로 구분해 여러 대원을 함께 볼 때도 상태 차이가 드러나도록 했습니다.</p></div></section>
-<div class="fica-placeholders"><div></div><span>✣ FICA</span><div></div><div></div></div><p class="fica-note">제가 맡은 태블릿 메인 대시보드에서는 지휘관이 여러 대원의 상태를 빠르게 훑어볼 수 있도록 정보를 항목별 카</p><div class="fica-placeholder-wide"></div>
-<div class="fica-ui-gallery"><img class="ui-2" src="assets/latest/fica-ui2.png" alt="FICA 대시보드 UI 구성 요소 2" loading="lazy"><img class="ui-1" src="assets/latest/fica-ui1.png" alt="FICA 대시보드 UI 구성 요소 1" loading="lazy"><img class="ui-3" src="assets/latest/fica-ui3.png" alt="FICA 대시보드 UI 구성 요소 3" loading="lazy"><img class="ui-4" src="assets/latest/fica-ui4.png" alt="FICA 대시보드 UI 구성 요소 4" loading="lazy"><img class="ui-5" src="assets/latest/fica-ui5.png" alt="FICA 대시보드 UI 구성 요소 5" loading="lazy"><img class="ui-7" src="assets/latest/fica-ui7.png" alt="FICA 대시보드 UI 구성 요소 7" loading="lazy"><img class="ui-6" src="assets/latest/fica-ui6.png" alt="FICA 대시보드 UI 구성 요소 6" loading="lazy"></div></main><footer class="site-footer"><a href="https://www.instagram.com/nxxmtttttt/">@nxxmtttttt</a><a href="mailto:sm507noh@gmail.com">sm507noh@gmail.com</a><span>© 2026</span></footer><div class="viewport-mask" aria-hidden="true"></div></body></html>
+<figure class="fica-hero-media"><img src="assets/latest/fica-hero.jpg" alt="FICA 소방관 AI 파트너 서비스 키비주얼" width="1840" height="1026"></figure>
+<section class="fica-copy fica-overview"><h2>( Overview )</h2><p>FICA(피카)는 현장 진입 전부터 복귀 후 회복까지 소방대원과 지휘관의 업무를 지원하는 AI 서비스입니다. 대원은 먼저 진입한 로봇이 수집한 정보를 바탕으로 AR 고글에서 이동 경로와 위험 지점을 확인하고, 지휘관은 태블릿에서 현장 상황과 대원의 상태를 함께 살핍니다. 복귀 후에는 AI가 무전과 현장 기록을 바탕으로 보고서 초안을 작성해, 대원이 행정 업무에 들이는 시간을 줄이고 회복에 집중할 수 있도록 설계했습니다.</p></section>
+<figure class="fica-art fica-photo" aria-label="움직임이 느껴지는 알루미늄 표면 사진"><div class="fu-57" data-node-id="1034:13118" data-name="thumbnail">
+      <div class="fu-217" data-node-id="1039:13811" data-name="u8227328355_Oblique_photograph_of_the_brushed_aluminum_roller_s_a6252b67-321c-4b68-a953-584486171809 1">
+        <img alt="" class="fu-103" src="assets/fica-v2/49144.png" />
+      </div>
+    </div></figure>
+<section class="fica-copy fica-research-new"><h2>( RESEARCH )</h2><p>소방관을 위한 통합 서비스를 제안하고, 소방공무원 정신건강 실태조사에서 대원들이 겪는 심리적 불안에 주목했습니다. 팀은 현장 상황을 충분히 알기 어려울 때 판단의 부담도 커질 수 있다고 보았습니다. 이 가설을 바탕으로 현직 소방관과 비대면 인터뷰를 진행했습니다. 인터뷰에서 지휘관은 현장에 진입한 대원의 상태를 파악하기 어렵고, 대원은 제한된 정보로 눈앞의 상황을 판단해야 한다는 점을 확인했습니다. 팀은 지휘관이 대원의 상태를 살피고, 대원이 현장의 이동 경로와 위험 지점을 확인할 수 있도록 FICA를 기획했습니다. 저는 인터뷰를 바탕으로 지휘관과 대원의 페르소나를 작성하고, 현장 대응부터 복귀·회복과 다음 투입까지의 과정을 사용자 여정지도로 정리했습니다. 이를 바탕으로 역할별로 필요한 정보를 어디에서 확인할 수 있을지 태블릿 메뉴 구조도와 사용자 흐름도로 구체화했습니다.</p></section>
+<figure class="fica-art fica-dashboard" aria-label="FICA 지휘관용 태블릿 대시보드"><div class="fu-57" data-node-id="1013:6054" data-name="thumbnail">
+      <div class="fu-58" data-node-id="1013:6057" data-name="메인화면_대원">
+        <div class="fu-59" data-node-id="1013:6058">
+          <div class="fu-60" data-node-id="1013:6059" data-name="Nav">
+            <div class="fu-61" data-node-id="1013:6060" data-name="Top">
+              <div class="fu-62" data-node-id="1013:6061" data-name="FI;CA">
+                <div class="fu-63" data-node-id="1013:6062" data-name="Icons container">
+                  <div class="fu-64" data-node-id="I1013:6062;10:942" data-name="LOGO1">
+                    <div class="fu-65" data-node-id="I1013:6062;10:942;3421:33726">
+                      <img alt="" class="fu-3" src="assets/fica-v2/5f55c.svg" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="fu-66" data-node-id="1013:6064" data-name="Menu">
+                <div class="fu-67" data-node-id="1013:6065" data-name="ul">
+                  <div class="fu-68" data-node-id="I1013:6065;556:3401" data-name="li">
+                    <div class="fu-63" data-node-id="I1013:6065;556:3402" data-name="Icons container">
+                      <div class="fu-69" data-node-id="I1013:6065;556:3402;10:938" data-name="현장 전술ICON">
+                        <img alt="" class="fu-3" src="assets/fica-v2/d43ba.svg" />
+                      </div>
+                    </div>
+                    <p class="fu-70" data-node-id="I1013:6065;556:3403">
+                      현장 전술
+                    </p>
+                  </div>
+                  <div class="fu-71" data-node-id="I1013:6065;556:3404" data-name="li">
+                    <div class="fu-72" data-node-id="I1013:6065;556:3405">
+                      <p class="fu-73" data-node-id="I1013:6065;556:3406">
+                        실시간 로봇
+                      </p>
+                    </div>
+                    <div class="fu-72" data-node-id="I1013:6065;556:3407" data-name="li">
+                      <p class="fu-73" data-node-id="I1013:6065;556:3408">
+                        통합 전술 지도
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div class="fu-67" data-node-id="1013:6066" data-name="ul">
+                  <div class="fu-68" data-node-id="I1013:6066;556:3401" data-name="li">
+                    <div class="fu-63" data-node-id="I1013:6066;556:3402" data-name="Icons container">
+                      <div class="fu-69" data-node-id="I1013:6066;556:3402;10:938" data-name="관제 및 배정 ICON">
+                        <img alt="" class="fu-3" src="assets/fica-v2/fd48a.svg" />
+                      </div>
+                    </div>
+                    <p class="fu-70" data-node-id="I1013:6066;556:3403">
+                      관제 및 배정
+                    </p>
+                  </div>
+                  <div class="fu-71" data-node-id="I1013:6066;556:3404" data-name="li">
+                    <div class="fu-72" data-node-id="I1013:6066;556:3405">
+                      <p class="fu-73" data-node-id="I1013:6066;556:3406">
+                        바이탈 현황
+                      </p>
+                    </div>
+                    <div class="fu-72" data-node-id="I1013:6066;556:3407" data-name="li">
+                      <p class="fu-73" data-node-id="I1013:6066;556:3408">
+                        출동 배정
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div class="fu-67" data-node-id="1013:6067" data-name="ul">
+                  <div class="fu-68" data-node-id="I1013:6067;556:3401" data-name="li">
+                    <div class="fu-63" data-node-id="I1013:6067;556:3402" data-name="Icons container">
+                      <div class="fu-69" data-node-id="I1013:6067;556:3402;10:938" data-name="스마트 행정 ICON">
+                        <img alt="" class="fu-3" src="assets/fica-v2/df078.svg" />
+                      </div>
+                    </div>
+                    <p class="fu-70" data-node-id="I1013:6067;556:3403">
+                      스마트 행정
+                    </p>
+                  </div>
+                  <div class="fu-71" data-node-id="I1013:6067;556:3404" data-name="li">
+                    <div class="fu-72" data-node-id="I1013:6067;556:3405">
+                      <p class="fu-73" data-node-id="I1013:6067;556:3406">
+                        초안 보관함
+                      </p>
+                    </div>
+                    <div class="fu-72" data-node-id="I1013:6067;556:3407" data-name="li">
+                      <p class="fu-73" data-node-id="I1013:6067;556:3408">
+                        사고 데이터 리포트
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div class="fu-67" data-node-id="1013:6068" data-name="ul">
+                  <div class="fu-68" data-node-id="I1013:6068;556:3401" data-name="li">
+                    <div class="fu-63" data-node-id="I1013:6068;556:3402" data-name="Icons container">
+                      <div class="fu-69" data-node-id="I1013:6068;556:3402;10:938" data-name="심리 케어 ICON">
+                        <img alt="" class="fu-3" src="assets/fica-v2/e7a33.svg" />
+                      </div>
+                    </div>
+                    <p class="fu-70" data-node-id="I1013:6068;556:3403">
+                      심리 케어
+                    </p>
+                  </div>
+                  <div class="fu-71" data-node-id="I1013:6068;556:3404" data-name="li">
+                    <div class="fu-72" data-node-id="I1013:6068;556:3405">
+                      <p class="fu-73" data-node-id="I1013:6068;556:3406">
+                        심리 자가 진단
+                      </p>
+                    </div>
+                    <div class="fu-72" data-node-id="I1013:6068;556:3407" data-name="li">
+                      <p class="fu-73" data-node-id="I1013:6068;556:3408">
+                        맞춤 프로그램
+                      </p>
+                    </div>
+                    <div class="fu-72" data-node-id="I1013:6068;556:6436" data-name="li">
+                      <p class="fu-73" data-node-id="I1013:6068;556:6437">
+                        상담
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="fu-74" data-node-id="1013:6069">
+              <div class="fu-68" data-node-id="1013:6070">
+                <div class="fu-63" data-node-id="1013:6071" data-name="Icons container">
+                  <div class="fu-69" data-node-id="I1013:6071;10:938" data-name="설정 ICON">
+                    <img alt="" class="fu-3" src="assets/fica-v2/1c3f4.svg" />
+                  </div>
+                </div>
+                <p class="fu-75" data-node-id="1013:6072">
+                  설정
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="fu-76" data-node-id="1013:6073" data-name="메인화면">
+            <p class="fu-77" data-node-id="1013:6074">
+              김민준 대원님, 반가워요!
+            </p>
+            <div class="fu-78" data-node-id="1013:6075" data-name="알람">
+              <div class="fu-79" data-node-id="I1013:6075;292:3808" data-name="알림">
+                <img alt="" class="fu-3" src="assets/fica-v2/44646.svg" />
+              </div>
+              <div class="fu-80" data-node-id="I1013:6075;439:8719" data-name="알람 ICON">
+                <img alt="" class="fu-3" src="assets/fica-v2/880f0.svg" />
+              </div>
+            </div>
+            <div class="fu-81" data-node-id="1013:6076">
+              <div class="fu-82" data-node-id="1013:6077">
+                <div class="fu-83" data-node-id="1013:6078">
+                  <img alt="" class="fu-3" src="assets/fica-v2/bef62.svg" />
+                </div>
+                <div class="fu-84" data-node-id="1013:6079" data-name="바로 가기 ICON">
+                  <img alt="" class="fu-3" src="assets/fica-v2/e0fec.svg" />
+                </div>
+              </div>
+              <p class="fu-85" data-node-id="1013:6080">
+                상담
+              </p>
+              <div class="fu-86" data-node-id="1013:6081">
+                <div class="fu-87" data-node-id="1013:6082">
+                  <div class="fu-86" data-node-id="1013:6083" data-name="Mask group">
+                    <div class="fu-88" data-node-id="1013:6085" style="mask-image:url('assets/fica-v2/666d7.svg')" data-name="image 246">
+                      <div class="fu-89">
+                        <img alt="" class="fu-90" src="assets/fica-v2/0408d.png" />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="fu-91" data-node-id="1013:6086">
+                  <p class="fu-92" data-node-id="1013:6087">
+                    마음 챙김 명상
+                  </p>
+                  <p class="fu-93" data-node-id="1013:6088">
+                    맞춤 프로그램
+                  </p>
+                </div>
+                <div class="fu-94" data-node-id="1013:6089" data-name="Line 173 (Stroke)">
+                  <img alt="" class="fu-3" src="assets/fica-v2/415b7.svg" />
+                </div>
+                <div class="fu-95" data-node-id="1013:6090">
+                  <p class="fu-96" data-node-id="1013:6091">
+                    3/5주차
+                  </p>
+                </div>
+                <div class="fu-97" data-node-id="1013:6092">
+                  <div class="fu-98">
+                    <img alt="" class="fu-7" src="assets/fica-v2/71d38.svg" />
+                  </div>
+                </div>
+              </div>
+              <div class="fu-99" data-node-id="1013:6093">
+                <div class="fu-100" data-node-id="1013:6094">
+                  <div class="fu-101" data-node-id="1013:6095">
+                    <img alt="" class="fu-3" src="assets/fica-v2/0feec.svg" />
+                  </div>
+                  <div class="fu-100" data-node-id="1013:6096">
+                    <div class="fu-99" data-node-id="1013:6097" data-name="Mask group">
+                      <div class="fu-102" data-node-id="1013:6099" style="mask-image:url('assets/fica-v2/666d7.svg')" data-name="image 253">
+                        <img alt="" class="fu-103" src="assets/fica-v2/be671.png" />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="fu-104" data-node-id="1013:6100">
+                  <p class="fu-92" data-node-id="1013:6101">
+                    원예 치유 테라피
+                  </p>
+                  <p class="fu-93" data-node-id="1013:6102">
+                    맞춤 프로그램
+                  </p>
+                </div>
+                <div class="fu-105" data-node-id="1013:6103" data-name="Line 173 (Stroke)">
+                  <img alt="" class="fu-3" src="assets/fica-v2/415b7.svg" />
+                </div>
+                <div class="fu-106" data-node-id="1013:6104">
+                  <div class="fu-98">
+                    <img alt="" class="fu-7" src="assets/fica-v2/e30fb.svg" />
+                  </div>
+                </div>
+                <div class="fu-107" data-node-id="1013:6105">
+                  <p class="fu-96" data-node-id="1013:6106">
+                    3/9주차
+                  </p>
+                </div>
+                <div class="fu-108" data-node-id="1013:6107">
+                  <div class="fu-98">
+                    <img alt="" class="fu-7" src="assets/fica-v2/73d00.svg" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="fu-109" data-node-id="1013:6108">
+              <p class="fu-110" data-node-id="1013:6109">
+                4월
+              </p>
+              <div class="fu-111" data-node-id="1013:6110">
+                <div class="fu-112" data-node-id="1013:6111">
+                  <p class="fu-113" data-node-id="1013:6112">
+                    S
+                  </p>
+                </div>
+                <div class="fu-112" data-node-id="1013:6113">
+                  <p class="fu-113" data-node-id="1013:6114">
+                    M
+                  </p>
+                </div>
+                <div class="fu-112" data-node-id="1013:6115">
+                  <p class="fu-113" data-node-id="1013:6116">
+                    T
+                  </p>
+                </div>
+                <div class="fu-112" data-node-id="1013:6117">
+                  <p class="fu-113" data-node-id="1013:6118">
+                    W
+                  </p>
+                </div>
+                <div class="fu-112" data-node-id="1013:6119">
+                  <p class="fu-113" data-node-id="1013:6120">
+                    T
+                  </p>
+                </div>
+                <div class="fu-112" data-node-id="1013:6121">
+                  <p class="fu-113" data-node-id="1013:6122">
+                    F
+                  </p>
+                </div>
+                <div class="fu-112" data-node-id="1013:6123">
+                  <p class="fu-113" data-node-id="1013:6124">
+                    S
+                  </p>
+                </div>
+              </div>
+              <div class="fu-114" data-node-id="1013:6125">
+                <div class="fu-112" data-node-id="1013:6126">
+                  <p class="fu-113" data-node-id="1013:6127">
+                    29
+                  </p>
+                </div>
+                <div class="fu-112" data-node-id="1013:6128">
+                  <p class="fu-113" data-node-id="1013:6129">
+                    30
+                  </p>
+                </div>
+                <div class="fu-112" data-node-id="1013:6130">
+                  <p class="fu-113" data-node-id="1013:6131">
+                    31
+                  </p>
+                </div>
+                <div class="fu-115" data-node-id="1013:6132">
+                  <p class="fu-116" data-node-id="1013:6133">
+                    1
+                  </p>
+                </div>
+                <div class="fu-117" data-node-id="1013:6134">
+                  <p class="fu-118" data-node-id="1013:6135">
+                    2
+                  </p>
+                </div>
+                <div class="fu-119" data-node-id="1013:6136">
+                  <p class="fu-116" data-node-id="1013:6137">
+                    3
+                  </p>
+                </div>
+                <div class="fu-120" data-node-id="1013:6138">
+                  <p class="fu-118" data-node-id="1013:6139">
+                    4
+                  </p>
+                </div>
+              </div>
+              <div class="fu-121" data-node-id="1013:6140">
+                <div class="fu-120" data-node-id="1013:6141">
+                  <p class="fu-118" data-node-id="1013:6142">
+                    5
+                  </p>
+                </div>
+                <div class="fu-120" data-node-id="1013:6143">
+                  <p class="fu-118" data-node-id="1013:6144">
+                    6
+                  </p>
+                </div>
+                <div class="fu-119" data-node-id="1013:6145">
+                  <p class="fu-116" data-node-id="1013:6146">
+                    7
+                  </p>
+                </div>
+                <div class="fu-119" data-node-id="1013:6147">
+                  <p class="fu-116" data-node-id="1013:6148">
+                    8
+                  </p>
+                </div>
+                <div class="fu-119" data-node-id="1013:6149">
+                  <p class="fu-116" data-node-id="1013:6150">
+                    9
+                  </p>
+                </div>
+                <div class="fu-120" data-node-id="1013:6151">
+                  <p class="fu-118" data-node-id="1013:6152">
+                    10
+                  </p>
+                </div>
+                <div class="fu-120" data-node-id="1013:6153">
+                  <p class="fu-118" data-node-id="1013:6154">
+                    11
+                  </p>
+                </div>
+              </div>
+              <div class="fu-122" data-node-id="1013:6155">
+                <div class="fu-123">
+                  <img alt="" class="fu-7" src="assets/fica-v2/3b175.svg" />
+                </div>
+              </div>
+              <div class="fu-124" data-node-id="1013:6156">
+                <div class="fu-125" data-node-id="1013:6157">
+                  <div class="fu-126" data-node-id="1013:6158">
+                    <div class="fu-127" data-node-id="1013:6159">
+                      <p class="fu-128">04.01</p>
+                    </div>
+                    <div class="fu-129" data-node-id="1013:6160">
+                      <div class="fu-130" data-node-id="1013:6161">
+                        <div class="fu-131">
+                          <div class="fu-132">
+                            <div class="fu-133">
+                              <img alt="" class="fu-7" src="assets/fica-v2/16678.svg" />
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="fu-134" data-node-id="1013:6162">
+                        <div class="fu-135" data-node-id="1013:6163">
+                          <div class="fu-136" data-node-id="1013:6164" data-name="채팅 ICON">
+                            <img alt="" class="fu-3" src="assets/fica-v2/a6cbc.svg" />
+                          </div>
+                          <div class="fu-137" data-node-id="1013:6165">
+                            <p class="fu-138">김미애 상담사 |  트라우마 심리 치료</p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="fu-125" data-node-id="1013:6166">
+                  <div class="fu-139" data-node-id="1013:6167">
+                    <div class="fu-127" data-node-id="1013:6168">
+                      <p class="fu-128">04.03</p>
+                    </div>
+                    <div class="fu-140" data-node-id="1013:6169">
+                      <div class="fu-141" data-node-id="1013:6170">
+                        <div class="fu-131">
+                          <div class="fu-142">
+                            <div class="fu-143">
+                              <img alt="" class="fu-7" src="assets/fica-v2/750d8.svg" />
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="fu-144" data-node-id="1013:6171">
+                        <div class="fu-145 fc-col-1 fc-row-1" data-node-id="1013:6172" data-name="Subtract">
+                          <div class="fu-146">
+                            <img alt="" class="fu-7" src="assets/fica-v2/c1b23.svg" />
+                          </div>
+                        </div>
+                        <div class="fu-147 fc-col-1 fc-row-1" data-node-id="1013:6173">
+                          <div class="fu-148 fc-col-1 fc-row-1" data-node-id="1013:6174">
+                            <p class="fu-138">김이박 강사 |  회복 호흡법 1주차</p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="fu-125" data-node-id="1013:6175">
+                  <div class="fu-126" data-node-id="1013:6176">
+                    <div class="fu-127" data-node-id="1013:6177">
+                      <p class="fu-128">04.07</p>
+                    </div>
+                    <div class="fu-140" data-node-id="1013:6178">
+                      <div class="fu-141" data-node-id="1013:6179">
+                        <div class="fu-131">
+                          <div class="fu-142">
+                            <div class="fu-143">
+                              <img alt="" class="fu-7" src="assets/fica-v2/750d8.svg" />
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="fu-144" data-node-id="1013:6180">
+                        <div class="fu-145 fc-col-1 fc-row-1" data-node-id="1013:6181" data-name="Subtract">
+                          <div class="fu-146">
+                            <img alt="" class="fu-7" src="assets/fica-v2/c1b23.svg" />
+                          </div>
+                        </div>
+                        <div class="fu-147 fc-col-1 fc-row-1" data-node-id="1013:6182">
+                          <div class="fu-148 fc-col-1 fc-row-1" data-node-id="1013:6183">
+                            <p class="fu-138">김이박 강사 |  회복 호흡법 1주차</p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="fu-149" data-node-id="1013:6184">
+                <div class="fu-150" data-node-id="1013:6185">
+                  <img alt="" class="fu-3" src="assets/fica-v2/aa518.svg" />
+                </div>
+                <div class="fu-151" data-node-id="1013:6186" data-name="바로 가기 ICON">
+                  <img alt="" class="fu-3" src="assets/fica-v2/4a4a1.svg" />
+                </div>
+              </div>
+            </div>
+            <div class="fu-152" data-node-id="1013:6187" style="background-image:linear-gradient(-54.59326328879544deg, rgb(255, 255, 255) 2.2093%, rgb(243, 255, 71) 41.96%)">
+              <div class="fu-153" data-node-id="1013:6188">
+                <div class="fu-154" data-node-id="1013:6189">
+                  <p class="fu-40">0</p>
+                </div>
+                <div class="fu-155" data-node-id="1013:6190">
+                  <div class="fu-42">
+                    <div class="fu-156">
+                      <div class="fu-157">
+                        <img alt="" class="fu-7" src="assets/fica-v2/e1960.svg" />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="fu-158" data-node-id="1013:6191">
+                <p class="fu-159" data-node-id="1013:6192">
+                  20260208-PF-01
+                </p>
+                <p class="fu-160" data-node-id="1013:6193">
+                  AI 보고서 초안 생성 완료
+                </p>
+              </div>
+              <div class="fu-161" data-node-id="1013:6194">
+                <div class="fu-162" data-node-id="1013:6195">
+                  <img alt="" class="fu-3" src="assets/fica-v2/36c83.svg" />
+                </div>
+                <div class="fu-163" data-node-id="1013:6196" data-name="Icons container">
+                  <div class="fu-69" data-node-id="I1013:6196;10:934" data-name="스마트 행정 ICON">
+                    <img alt="" class="fu-3" src="assets/fica-v2/64289.svg" />
+                  </div>
+                </div>
+              </div>
+              <div class="fu-164" data-node-id="1013:6197" data-name="바로 가기 ICON">
+                <img alt="" class="fu-3" src="assets/fica-v2/868bb.svg" />
+              </div>
+              <div class="fu-165" data-node-id="1013:6198">
+                <div class="fu-166" data-node-id="1013:6199" style="background-image:linear-gradient(111.92153768056365deg, rgb(33, 33, 33) 6.5482%, rgb(58, 58, 58) 93.452%)" ></div>
+                <p class="fu-167" data-node-id="1013:6200">
+                  바로가기
+                </p>
+              </div>
+              <div class="fu-168" data-node-id="1013:6201">
+                <div class="fu-169" data-node-id="1013:6202">
+                  <img alt="" class="fu-3" src="assets/fica-v2/14823.svg" />
+                </div>
+                <div class="fu-84" data-node-id="1013:6203" data-name="바로 가기 ICON">
+                  <img alt="" class="fu-3" src="assets/fica-v2/ccf82.svg" />
+                </div>
+              </div>
+            </div>
+            <div class="fu-170" data-node-id="1013:6204">
+              <p class="fu-171" data-node-id="1013:6205">
+                회복 지연 알림
+              </p>
+              <div class="fu-172" data-node-id="1013:6206">
+                <img alt="" class="fu-3" src="assets/fica-v2/36e96.svg" />
+              </div>
+              <div class="fu-173" data-node-id="1013:6209">
+                <div class="fu-174" data-node-id="1013:6210">
+                  <div class="fu-175" data-node-id="1013:6211">
+                    <p class="fu-40">100</p>
+                  </div>
+                  <div class="fu-176" data-node-id="1013:6212">
+                    <p class="fu-40">0</p>
+                  </div>
+                  <div class="fu-177" data-node-id="1013:6213">
+                    <p class="fu-40">25</p>
+                  </div>
+                  <div class="fu-178" data-node-id="1013:6214">
+                    <p class="fu-40">50</p>
+                  </div>
+                  <div class="fu-179" data-node-id="1013:6215">
+                    <p class="fu-40">75</p>
+                  </div>
+                  <div class="fu-180" data-node-id="1013:6216" style="container-type:size">
+                    <div class="fu-181">
+                      <div class="fu-23">
+                        <div class="fu-123">
+                          <img alt="" class="fu-7" src="assets/fica-v2/34bf9.svg" />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="fu-182" data-node-id="1013:6217" style="container-type:size">
+                    <div class="fu-181">
+                      <div class="fu-23">
+                        <div class="fu-123">
+                          <img alt="" class="fu-7" src="assets/fica-v2/34bf9.svg" />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="fu-183" data-node-id="1013:6218" style="container-type:size">
+                    <div class="fu-184">
+                      <div class="fu-23">
+                        <div class="fu-185">
+                          <img alt="" class="fu-7" src="assets/fica-v2/d7158.svg" />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="fu-186" data-node-id="1013:6219" style="container-type:size">
+                    <div class="fu-181">
+                      <div class="fu-23">
+                        <div class="fu-123">
+                          <img alt="" class="fu-7" src="assets/fica-v2/34bf9.svg" />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="fu-187" data-node-id="1013:6220" style="container-type:size">
+                    <div class="fu-181">
+                      <div class="fu-23">
+                        <div class="fu-123">
+                          <img alt="" class="fu-7" src="assets/fica-v2/34bf9.svg" />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="fu-188" data-node-id="1013:6221" style="container-type:size">
+                    <div class="fu-181">
+                      <div class="fu-23">
+                        <div class="fu-123">
+                          <img alt="" class="fu-7" src="assets/fica-v2/34bf9.svg" />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="fu-189" data-node-id="1013:6222">
+                    <div class="fu-190">
+                      <img alt="" class="fu-7" src="assets/fica-v2/4d589.svg" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="fu-191" data-node-id="1013:6223">
+                <p class="fu-192" data-node-id="1013:6224">
+                  98
+                </p>
+              </div>
+              <div class="fu-193" data-node-id="1013:6225" data-name="확인 ICON">
+                <img alt="" class="fu-3" src="assets/fica-v2/5bd3b.svg" />
+              </div>
+            </div>
+            <div class="fu-194" data-node-id="1013:6226">
+              <p class="fu-195" data-node-id="1013:6231">
+                종합 심리 상태
+              </p>
+              <div class="fu-196" data-node-id="1013:6232">
+                <img alt="" class="fu-3" src="assets/fica-v2/aca6c.svg" />
+              </div>
+              <div class="fu-197" data-node-id="1013:6235">
+                <div class="fu-198" data-node-id="1013:6236">
+                  <div class="fu-199" data-node-id="1013:6237" data-name="확인 ICON">
+                    <img alt="" class="fu-3" src="assets/fica-v2/f1add.svg" />
+                  </div>
+                  <div class="fu-200" data-node-id="1013:6238">
+                    <p class="fu-40">신체적 과부하 상태</p>
+                  </div>
+                </div>
+                <div class="fu-198" data-node-id="1013:6239">
+                  <div class="fu-199" data-node-id="1013:6240" data-name="확인 ICON">
+                    <img alt="" class="fu-3" src="assets/fica-v2/f1add.svg" />
+                  </div>
+                  <div class="fu-200" data-node-id="1013:6241">
+                    <p class="fu-40">현장 활동 중 최대 심박수 도달 횟수 4회</p>
+                  </div>
+                </div>
+              </div>
+              <div class="fu-201" data-node-id="1013:6242">
+                <div class="fu-202" data-node-id="1013:6243" data-name="Mask group">
+                  <img alt="" class="fu-3" src="assets/fica-v2/205b3.svg" />
+                </div>
+                <div class="fu-203" data-node-id="1013:6253" data-name="Union">
+                  <img alt="" class="fu-3" src="assets/fica-v2/64f76.svg" />
+                </div>
+                <div class="fu-204" data-node-id="1013:6259">
+                  <img alt="" class="fu-3" src="assets/fica-v2/5bddc.svg" />
+                </div>
+                <div class="fu-205" data-node-id="1013:6260">
+                  <img alt="" class="fu-3" height="34.828" src="assets/fica-v2/83fc5.png" width="34.828" />
+                </div>
+                <p class="fu-206" data-node-id="1013:6262">
+                  위험
+                </p>
+                <div class="fu-207" data-node-id="1013:6263">
+                  <p class="fu-208">종합 심리 상태</p>
+                </div>
+                <div class="fu-209" data-node-id="1013:6264">
+                  <div class="fu-210">
+                    <div class="fu-211">
+                      <img alt="" class="fu-3" src="assets/fica-v2/02de8.svg" />
+                    </div>
+                  </div>
+                </div>
+                <div class="fu-212" data-node-id="1013:6265">
+                  <div class="fu-210">
+                    <div class="fu-213">
+                      <img alt="" class="fu-3" src="assets/fica-v2/5385f.svg" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <p class="fu-214" data-node-id="1013:6266">
+                76%
+              </p>
+              <div class="fu-215" data-node-id="1013:6267">
+                <p class="fu-216">현장의 긴장이 퇴근길까지 이어지지</p>
+                <p class="fu-208">않도록 환기가 필요합니다</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div></figure>
+<section class="fica-design"><h2>현장 대원의 시점에서 FICA의<br>사용 장면을 구성했습니다.</h2><div><h3>( DESIGN )</h3><p>소방관의 업무 흐름을 따라 FICA를 언제, 어떻게 사용하는지 보여주는 영상 시나리오를 작성했습니다. 대원이 고글을 착용하는 장면에서는 이동 경로와 위험 지점이 대원의 시야에 어떻게 나타나는지 보여주는 AR 화면을 디자인했습니다.</p></div></section>
+<figure class="fica-art fica-component-grid" aria-label="대원 상태 게이지와 AI 보고서 카드"><div class="fu-0" data-node-id="1034:13049">
+      <div class="fu-1 fc-col-1 fc-row-1" data-node-id="1034:13050" data-name="thumbnail">
+        <div class="fu-2" data-node-id="1039:13694" data-name="FICA-gauge-4x 1">
+          <img alt="" class="fu-3" src="assets/fica-v2/85329.svg" />
+          <div class="fu-4" data-node-id="1039:13696" data-name="Vector">
+            <img alt="" class="fu-3" src="assets/fica-v2/8c052.svg" />
+          </div>
+          <div class="fu-5" data-node-id="1039:13697" data-name="Vector">
+            <div class="fu-6">
+              <img alt="" class="fu-7" src="assets/fica-v2/b7e02.svg" />
+            </div>
+          </div>
+          <div class="fu-8" data-node-id="1039:13698" data-name="Vector">
+            <img alt="" class="fu-3" src="assets/fica-v2/0044f.svg" />
+          </div>
+          <div class="fu-9" data-node-id="1039:13699" data-name="Vector">
+            <img alt="" class="fu-3" src="assets/fica-v2/60569.svg" />
+          </div>
+          <div class="fu-9" data-node-id="1039:13700" data-name="Vector">
+            <img alt="" class="fu-3" height="48" src="assets/fica-v2/c6171.png" width="48" />
+          </div>
+          <div class="fu-10" data-node-id="1039:13701" data-name="Vector">
+            <img alt="" class="fu-3" src="assets/fica-v2/30fe6.svg" />
+          </div>
+          <div class="fu-11" data-node-id="1039:13702" data-name="Vector">
+            <img alt="" class="fu-3" src="assets/fica-v2/36f88.svg" />
+          </div>
+          <div class="fu-12" data-node-id="1039:13703" data-name="Vector">
+            <img alt="" class="fu-3" src="assets/fica-v2/55b31.svg" />
+          </div>
+          <div class="fu-13" data-node-id="1039:13704" data-name="Vector">
+            <img alt="" class="fu-3" src="assets/fica-v2/38cca.svg" />
+          </div>
+          <div class="fu-14" data-node-id="1039:13705" data-name="Vector">
+            <img alt="" class="fu-3" src="assets/fica-v2/ef9dc.svg" />
+          </div>
+          <div class="fu-15" data-node-id="1039:13706" data-name="Vector">
+            <img alt="" class="fu-3" src="assets/fica-v2/cb039.svg" />
+          </div>
+          <div class="fu-16" data-node-id="1039:13707" data-name="Vector">
+            <div class="fu-17">
+              <img alt="" class="fu-7" src="assets/fica-v2/94477.svg" />
+            </div>
+          </div>
+          <div class="fu-18" data-node-id="1039:13708" data-name="Vector">
+            <div class="fu-19">
+              <img alt="" class="fu-7" src="assets/fica-v2/cd02f.svg" />
+            </div>
+          </div>
+          <div class="fu-20" data-node-id="1039:13714" style="" data-name="Frame">
+            <div class="fu-21" data-node-id="1039:13718" style="container-type:size">
+              <div class="fu-22">
+                <div class="fu-23" data-name="Vector">
+                  <img alt="" class="fu-3" height="40.568" src="assets/fica-v2/bf337.png" width="40.568" />
+                </div>
+              </div>
+            </div>
+            <div class="fu-24" data-node-id="1039:13719" data-name="Vector">
+              <img alt="" class="fu-3" src="assets/fica-v2/a72d0.svg" />
+            </div>
+          </div>
+          <div class="fu-25" data-node-id="1039:13720" data-name="Frame" ></div>
+          <div class="fu-26" data-node-id="1039:13799" data-name="Vector">
+            <img alt="" class="fu-3" src="assets/fica-v2/9c9de.svg" />
+          </div>
+          <div class="fu-27" data-node-id="1039:13800" data-name="Vector">
+            <img alt="" class="fu-3" src="assets/fica-v2/9c9de.svg" />
+          </div>
+          <div class="fu-28" data-node-id="1039:13801" data-name="Vector">
+            <img alt="" class="fu-3" src="assets/fica-v2/0ec7d.svg" />
+          </div>
+          <div class="fu-29" data-node-id="1039:13802" data-name="Vector">
+            <div class="fu-30">
+              <img alt="" class="fu-7" src="assets/fica-v2/3f444.svg" />
+            </div>
+          </div>
+          <div class="fu-31" data-node-id="1039:13803" data-name="Vector">
+            <img alt="" class="fu-3" src="assets/fica-v2/9c9de.svg" />
+          </div>
+          <div class="fu-32" data-node-id="1039:13804" data-name="Vector">
+            <img alt="" class="fu-3" src="assets/fica-v2/9c9de.svg" />
+          </div>
+          <div class="fu-33" data-node-id="1039:13805" data-name="Vector">
+            <img alt="" class="fu-3" src="assets/fica-v2/9c9de.svg" />
+          </div>
+          <div class="fu-34" data-node-id="1039:13806" data-name="Vector">
+            <img alt="" class="fu-3" src="assets/fica-v2/9c9de.svg" />
+          </div>
+          <div class="fu-35" data-node-id="1039:13807" data-name="Vector">
+            <img alt="" class="fu-3" src="assets/fica-v2/9c9de.svg" />
+          </div>
+        </div>
+      </div>
+      <div class="fu-36 fc-col-2" data-node-id="1034:13087" data-name="thumbnail" ></div>
+      <div class="fu-1 fc-col-1 fc-row-2" data-node-id="1034:13088" data-name="thumbnail">
+        <div class="fu-37" data-node-id="1034:13089" style="background-image:linear-gradient(-54.5932628092001deg, rgb(255, 255, 255) 2.2093%, rgb(243, 255, 71) 41.96%)">
+          <div class="fu-38" data-node-id="1034:13090">
+            <div class="fu-39" data-node-id="1034:13091">
+              <p class="fu-40">0</p>
+            </div>
+            <div class="fu-41" data-node-id="1034:13092">
+              <div class="fu-42">
+                <div class="fu-43">
+                  <div class="fu-44">
+                    <img alt="" class="fu-7" src="assets/fica-v2/1b76a.svg" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="fu-45" data-node-id="1034:13093">
+            <p class="fu-46" data-node-id="1034:13094">
+              20260208-PF-01
+            </p>
+            <p class="fu-47" data-node-id="1034:13095">
+              AI 보고서 초안 생성 완료
+            </p>
+          </div>
+          <div class="fu-48" data-node-id="1034:13096">
+            <div class="fu-49" data-node-id="1034:13097">
+              <img alt="" class="fu-3" src="assets/fica-v2/dda21.svg" />
+            </div>
+            <div class="fu-50" data-node-id="1034:13098" data-name="Icons container">
+              <div class="fu-51" data-node-id="I1034:13098;10:934" data-name="스마트 행정 ICON">
+                <img alt="" class="fu-3" src="assets/fica-v2/aa839.svg" />
+              </div>
+            </div>
+          </div>
+          <div class="fu-52" data-node-id="1034:13099" data-name="바로 가기 ICON">
+            <img alt="" class="fu-3" src="assets/fica-v2/04321.svg" />
+          </div>
+          <div class="fu-53" data-node-id="1034:13100">
+            <div class="fu-54" data-node-id="1034:13101" style="background-image:linear-gradient(111.9215368781467deg, rgb(33, 33, 33) 6.5482%, rgb(58, 58, 58) 93.452%)" ></div>
+            <p class="fu-55" data-node-id="1034:13102">
+              바로가기
+            </p>
+          </div>
+          <div class="fu-56" data-node-id="1034:13103">
+            <img alt="" class="fu-3" src="assets/fica-v2/39ccb.svg" />
+          </div>
+        </div>
+      </div>
+    </div></figure>
+<section class="fica-design"><h2>현장 대원의 시점에서 FICA의<br>사용 장면을 구성했습니다.</h2><div><h3>( DESIGN )</h3><p>소방관의 업무 흐름을 따라 FICA를 언제, 어떻게 사용하는지 보여주는 영상 시나리오를 작성했습니다. 대원이 고글을 착용하는 장면에서는 이동 경로와 위험 지점이 대원의 시야에 어떻게 나타나는지 보여주는 AR 화면을 디자인했습니다.</p></div></section>
+<figure class="fica-art fica-ar" aria-label="소방관 시야의 AR 경로와 현장 정보 화면"><div class="fu-218" data-node-id="1034:13451">
+      <div class="fu-219" data-node-id="1034:13452" data-name="image 484">
+        <img alt="" class="fu-103" src="assets/fica-v2/13f93.png" />
+      </div>
+      <div class="fu-220" data-node-id="1034:13454" data-name="Exclude">
+        <div class="fu-221">
+          <img alt="" class="fu-7" src="assets/fica-v2/a0edd.svg" />
+        </div>
+      </div>
+      <div class="fu-222" data-node-id="1034:13457">
+        <div class="fu-223">
+          <img alt="" class="fu-7" src="assets/fica-v2/2ceff.svg" />
+        </div>
+      </div>
+      <div class="fu-224" data-node-id="1034:13461">
+        <div class="fu-225">
+          <img alt="" class="fu-7" src="assets/fica-v2/d593d.svg" />
+        </div>
+      </div>
+      <div class="fu-226" data-node-id="1034:13465">
+        <p class="fu-227">
+          <span class="fu-228">REC</span>
+          <span class="fu-229"> •</span>
+        </p>
+        <p class="fu-228">00:12:48</p>
+      </div>
+      <div class="fu-230" data-node-id="1034:13466">
+        <div class="fu-231" data-node-id="1034:13467">
+          <p class="fu-232" data-node-id="1034:13468">
+            구조자 위치
+          </p>
+          <p class="fu-233" data-node-id="1034:13469">
+            <span class="fu-234">12</span>
+            <span class="fu-235"> </span>
+            <span class="fu-236">m</span>
+          </p>
+        </div>
+        <div class="fu-237" data-node-id="1034:13470" data-name="Union">
+          <img alt="" class="fu-3" src="assets/fica-v2/9b0d2.svg" />
+        </div>
+      </div>
+      <div class="fu-238" data-node-id="1034:13473">
+        <p class="fu-239" data-node-id="1034:13474">
+          주변 온도
+        </p>
+        <div class="fu-240" data-node-id="1034:13475">
+          <p class="fu-241" data-node-id="1034:13476">
+            285℃
+          </p>
+          <p class="fu-239" data-node-id="1034:13477">
+            위험
+          </p>
+        </div>
+      </div>
+      <div class="fu-242" data-node-id="1034:13478">
+        <p class="fu-243" data-node-id="1034:13479">
+          현재 시간
+        </p>
+        <div class="fu-244" data-node-id="1034:13480">
+          <p class="fu-245" data-node-id="1034:13481">
+            14:38
+          </p>
+          <p class="fu-246" data-node-id="1034:13482">
+            2026.04.17 (화)
+          </p>
+        </div>
+      </div>
+      <div class="fu-247" data-node-id="1034:13483">
+        <p class="fu-243" data-node-id="1034:13484">
+          산소 농도
+        </p>
+        <div class="fu-240" data-node-id="1034:13485">
+          <p class="fu-241" data-node-id="1034:13486">
+            72%
+          </p>
+          <p class="fu-239" data-node-id="1034:13487">
+            보통
+          </p>
+        </div>
+      </div>
+      <div class="fu-248" data-node-id="1034:13488">
+        <div class="fu-249" data-node-id="1034:13489" ></div>
+        <p class="fu-250" data-node-id="1034:13490">
+          요구조자
+        </p>
+      </div>
+      <div class="fu-251" data-node-id="1034:13491">
+        <img alt="" class="fu-3" src="assets/fica-v2/8f923.svg" />
+      </div>
+      <div class="fu-252" data-node-id="1034:13492">
+        <div class="fu-253" data-node-id="1034:13493">
+          <img alt="" class="fu-3" src="assets/fica-v2/9895a.svg" />
+        </div>
+        <p class="fu-254" data-node-id="1034:13497">
+          위험
+        </p>
+      </div>
+      <div class="fu-255" data-node-id="1034:13498">
+        <div class="fu-256" data-node-id="1034:13499">
+          <img alt="" class="fu-3" src="assets/fica-v2/1c1d5.svg" />
+        </div>
+        <p class="fu-257" data-node-id="1034:13502">
+          85%
+        </p>
+      </div>
+      <div class="fu-258" data-node-id="1034:13503">
+        <div class="fu-259" data-node-id="1034:13504">
+          <div class="fu-231" data-node-id="1034:13505">
+            <p class="fu-260" data-node-id="1034:13506">
+              심장 박동
+            </p>
+            <p class="fu-261" data-node-id="1034:13507">
+              <span class="fu-234">128</span>
+              <span class="fu-262"> </span>
+              <span class="fu-235">BPM</span>
+            </p>
+          </div>
+        </div>
+        <div class="fu-263" data-node-id="1034:13508">
+          <div class="fu-264">
+            <img alt="" class="fu-7" src="assets/fica-v2/1d660.svg" />
+          </div>
+        </div>
+      </div>
+      <div class="fu-265" data-node-id="1034:13509" data-name="Subtract">
+        <img alt="" class="fu-3" src="assets/fica-v2/9a18d.svg" />
+      </div>
+      <div class="fu-266" data-node-id="1034:13516">
+        <p class="fu-257" data-node-id="1034:13517">
+          구조자 위치 안내
+        </p>
+      </div>
+      <div class="fu-267" data-node-id="1034:13518">
+        <p class="fu-257" data-node-id="1034:13519">
+          구조자 위치 안내
+        </p>
+      </div>
+      <div class="fu-268" data-node-id="1034:13520">
+        <div class="fu-269">
+          <img alt="" class="fu-7" src="assets/fica-v2/579b4.svg" />
+        </div>
+      </div>
+      <div class="fu-270" data-node-id="1034:13523">
+        <div class="fu-270" data-node-id="1034:13524">
+          <p class="fu-271" data-node-id="1034:13525">
+            <span class="fu-128">24</span>
+            <span class="fu-272">/65</span>
+          </p>
+          <div class="fu-273" data-node-id="1034:13526">
+            <div class="fu-274">
+              <div class="fu-275">
+                <img alt="" class="fu-3" src="assets/fica-v2/2dba1.svg" />
+              </div>
+            </div>
+          </div>
+          <div class="fu-276" data-node-id="1034:13527">
+            <div class="fu-277">
+              <div class="fu-275">
+                <img alt="" class="fu-3" src="assets/fica-v2/0cee9.svg" />
+              </div>
+            </div>
+          </div>
+          <div class="fu-278" data-node-id="1034:13528">
+            <img alt="" class="fu-3" src="assets/fica-v2/278ca.svg" />
+          </div>
+          <div class="fu-279" data-node-id="1034:13529">
+            <div class="fu-280" data-node-id="1034:13530">
+              <div class="fu-281">
+                <div class="fu-282">
+                  <img alt="" class="fu-3" height="22.744" src="assets/fica-v2/e34f1.png" width="22.744" />
+                </div>
+              </div>
+            </div>
+            <div class="fu-283" data-node-id="1034:13531">
+              <img alt="" class="fu-3" src="assets/fica-v2/f78c3.svg" />
+            </div>
+          </div>
+          <div class="fu-284" data-node-id="1034:13532">
+            <img alt="" class="fu-3" src="assets/fica-v2/72014.svg" />
+          </div>
+        </div>
+        <div class="fu-285" data-node-id="1034:13535">
+          <div class="fu-286" data-node-id="1034:13536">
+            <div class="fu-287" data-node-id="1034:13537">
+              <img alt="" class="fu-3" src="assets/fica-v2/9a0a5.svg" />
+            </div>
+            <p class="fu-288" data-node-id="1034:13538">
+              미구조
+            </p>
+          </div>
+          <div class="fu-286" data-node-id="1034:13539">
+            <div class="fu-287" data-node-id="1034:13540">
+              <img alt="" class="fu-3" src="assets/fica-v2/dfa3a.svg" />
+            </div>
+            <p class="fu-288" data-node-id="1034:13541">
+              구조
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="fu-289" data-node-id="1034:13542">
+        <div class="fu-290" data-node-id="1034:13543" ></div>
+        <div class="fu-291" data-node-id="1034:13544">
+          <p class="fu-292" data-node-id="1034:13545">
+            위치
+          </p>
+          <p class="fu-293" data-node-id="1034:13546">
+            2F_A1
+          </p>
+        </div>
+        <div class="fu-294" data-node-id="1034:13547">
+          <div class="fu-295">
+            <img alt="" class="fu-7" src="assets/fica-v2/9e90a.svg" />
+          </div>
+        </div>
+      </div>
+      <div class="fu-296" data-node-id="1034:13561">
+        <div class="fu-297">
+          <div class="fu-298">
+            <img alt="" class="fu-3" src="assets/fica-v2/c535f.svg" />
+          </div>
+        </div>
+      </div>
+      <div class="fu-299" data-node-id="1034:13562">
+        <img alt="" class="fu-3" src="assets/fica-v2/46fd3.svg" />
+      </div>
+      <div class="fu-300" data-node-id="1034:13563">
+        <img alt="" class="fu-3" src="assets/fica-v2/46fd3.svg" />
+      </div>
+      <div class="fu-301" data-node-id="1034:13564">
+        <img alt="" class="fu-3" src="assets/fica-v2/46fd3.svg" />
+      </div>
+      <div class="fu-302" data-node-id="1034:13565">
+        <div class="fu-297">
+          <div class="fu-303">
+            <img alt="" class="fu-3" src="assets/fica-v2/96e19.svg" />
+          </div>
+        </div>
+      </div>
+    </div></figure></main><footer class="site-footer"><a href="https://www.instagram.com/nxxmtttttt/">@nxxmtttttt</a><a href="mailto:sm507noh@gmail.com">sm507noh@gmail.com</a><span>© 2026</span></footer><div class="viewport-mask" aria-hidden="true"></div></body></html>
