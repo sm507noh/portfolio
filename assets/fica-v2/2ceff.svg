@@ -1,0 +1,30 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1314.19" height="612.946" viewBox="0 0 1314.19 612.946" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 1107">
+<g id="Line 185" filter="url(#filter0_f_0_65)">
+<path d="M10.2216 59.9022L51.2439 23.28L171.94 10.5417H275.742L309.192 43.9793H425.16H657.097H889.033H1005L1038.45 10.5417H1142.25L1262.95 23.28L1303.97 59.9022" stroke-width="1.91667" stroke="#E0E0E0"/>
+</g>
+<g id="Vector 1175" filter="url(#filter1_f_0_65)">
+<path d="M184.897 151.43L146.564 169.865C146.564 169.865 114.134 295.213 114.134 376.965C114.134 458.716 146.564 584.064 146.564 584.064L184.897 602.499" stroke-width="1.91667" stroke="#E0E0E0"/>
+</g>
+<g id="Vector 1176" filter="url(#filter2_f_0_65)">
+<path d="M1129.81 151.43L1168.15 169.865C1168.15 169.865 1200.58 295.213 1200.58 376.965C1200.58 458.716 1168.15 584.064 1168.15 584.064L1129.81 602.499" stroke-width="1.91667" stroke="#E0E0E0"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_0_65" x="1.78814e-07" y="-2.98023e-07" width="1314.19" height="70.2005" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="4.79167" result="effect1_foregroundBlur_0_65"/>
+</filter>
+<filter id="filter1_f_0_65" x="103.592" y="140.983" width="91.3036" height="471.963" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="4.79167" result="effect1_foregroundBlur_0_65"/>
+</filter>
+<filter id="filter2_f_0_65" x="1119.81" y="140.983" width="91.3036" height="471.963" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="4.79167" result="effect1_foregroundBlur_0_65"/>
+</filter>
+</defs>
+</svg>
