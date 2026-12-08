@@ -94,11 +94,11 @@ body,body *{font-family:'Wanted Sans Variable',sans-serif!important}
 [hidden]{display:none!important}
 :root{--pad:2.083333vw;--gap:1.041667vw;--thumb:calc((100vw - 2 * var(--pad) - 2 * var(--gap))/3)}
 main{--w:var(--thumb)}
-.brand,.pdf-label{position:absolute;top:clamp(26px,2.1875vw,49px);transform:translateY(-50%)}
+.brand{position:absolute;top:clamp(26px,2.1875vw,49px);transform:translateY(-50%)}
 .brand{left:var(--pad);display:flex;align-items:center;gap:.4167vw;padding:0;border:0;background:none;color:#181818;cursor:pointer;font-size:clamp(20px,1.3542vw,32px);font-weight:700;letter-spacing:-.02em}
 .brand i{width:.84615em;height:.84615em;background:currentColor}
 .list-mode .brand i{display:none}
-.works-nav{left:34.375%}.about-nav{left:42.45%}.pdf-label{right:var(--pad);background:#181818;color:#f7f7f7;padding:0 .25em;font-weight:600}
+.works-nav{left:34.375%}.about-nav{left:42.45%}
 .section-title{font-size:clamp(48px,5.20833vw,145px);line-height:1.1;font-weight:500;letter-spacing:-.04em;margin:0;color:#181818}
 .section-title sup{display:inline-block;font-size:clamp(12px,.83333vw,20px);vertical-align:top;margin-top:.78em;letter-spacing:-.02em}
 main>.section-title{position:absolute;left:var(--pad);top:max(70px,5.20833vw)}
@@ -115,7 +115,7 @@ main>.section-title{position:absolute;left:var(--pad);top:max(70px,5.20833vw)}
 /* Desktop dimensions follow the 1920 px Figma frames. */
 body {--unit:calc(100vw / 1920)}
 header {height:calc(60 * var(--unit));background:transparent url("assets/header-gradient.png") center top / 100% 100% no-repeat}
-.brand,.pdf-label,header a {top:calc(42 * var(--unit))}
+.brand,header a {top:calc(42 * var(--unit))}
 .section-title {position:relative}
 .section-title sup {position:absolute;left:calc(290 * var(--unit));top:calc(15 * var(--unit));margin:0;font-weight:600;line-height:1.38;white-space:nowrap}
 .scene {left:50%}
@@ -135,7 +135,7 @@ main {container-type:inline-size}
 @media(min-width:801px){.cards b,.cards span{line-height:1.3125} .brand{font-size:1.354167vw} .section-title{font-size:5.208333vw} .cards{row-gap:3.333333vw}}
 @media(max-width:800px){
  header,#detail header {display:flex;align-items:center;gap:clamp(8px,2.5vw,20px);padding:0 var(--pad);height:58px}
- header .brand,header a,header .pdf-label{position:static;transform:none;white-space:nowrap}
+ header .brand,header a{position:static;transform:none;white-space:nowrap}
  .brand{margin-right:auto}.section-title sup{position:static;margin:8px 0 0 3px}
  #about{padding-bottom:80px}.fact{grid-template-columns:1fr;padding:12px 0;gap:8px}.fact dl{grid-template-columns:minmax(96px,32%) minmax(0,1fr);gap:4px 8px}
  .fact dd{overflow-wrap:anywhere}.projects{width:52vw}
@@ -146,7 +146,7 @@ main {container-type:inline-size}
 </style>
 </head><body>
 <div class="entry-loader" role="status" aria-label="작업 이미지 로딩"><span aria-hidden="true">000</span></div>
-<header><button type="button" class="brand" aria-label="리스트 보기로 전환">NOHSM<i aria-hidden="true"></i></button><a class="works-nav" href="#work">Works</a><a class="about-nav" href="#about">About &amp; Contact</a><span class="pdf-label">PDF</span></header>
+<header><button type="button" class="brand" aria-label="리스트 보기로 전환">NOHSM<i aria-hidden="true"></i></button><a class="works-nav" href="#work">Works</a><a class="about-nav" href="#about">About &amp; Contact</a></header>
 <main id="work" aria-label="작업물 갤러리">
 <h1 class="section-title">Works <sup>( 07 )</sup></h1><nav class="projects" aria-label="작업 선택"></nav>
 <span class="category"></span><span class="date"></span><div class="number" aria-hidden="true"><div class="project-track number-track"></div></div>
