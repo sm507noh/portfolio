@@ -104,7 +104,7 @@ main{--w:var(--thumb)}
 main>.section-title{position:absolute;left:var(--pad);top:max(70px,5.20833vw)}
 #work-list,#about{padding:max(70px,5.20833vw) var(--pad) 15.625vw}
 .cards{margin-top:6.66667vw;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3.33333vw var(--gap)}
-.cards b,.cards span{display:block;font-size:clamp(12px,.83333vw,20px);line-height:1.3}.cards b{margin-top:.41667vw;font-weight:600}.cards span,.profile span,.profile address,#about footer{color:#858585}
+.cards b,.cards span{display:block;font-size:clamp(12px,.83333vw,20px);line-height:1.3}.cards b{margin-top:.41667vw;font-weight:600}.cards span{margin-top:4px}.cards span,.profile span,.profile address,#about footer{color:#858585}
 .thumb{width:100%;aspect-ratio:3/2;background:#d9d9d9;border-radius:0}.thumb img{width:100%;height:100%;display:block;border-radius:0}
 #about{min-height:70.3125vw;position:relative}.about-columns{margin-top:6.66667vw;display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)}
 .profile img{width:15.10417vw;display:block;margin-bottom:.625vw}.profile span,.profile b{display:block}.profile address{margin-top:1.6667vw;font-style:normal;line-height:1.65}
@@ -167,7 +167,7 @@ main {container-type:inline-size}
 <figure class="leaflet"><img data-art="leaflet" alt="착! 선행 리플렛"></figure><div class="image-caption"><span>Leaflet</span></div></article><footer class="site-footer"><a href="https://www.instagram.com/nxxmtttttt/">@nxxmtttttt</a><a href="mailto:sm507noh@gmail.com">sm507noh@gmail.com</a><span>© 2026</span></footer></div></div>
 </div></div></div>
 <script>
-const listWorks = [{"title":"착!(Chak!)","year":2026,"category":"Service, Campaign","date":"Jul - Dec 2026","image":"assets/thumb-chak.png"},{"title":"DRIFFIN°","year":2026,"category":"UX/UI","date":"","image":"assets/thumb-driffin.png"},{"title":"What I Dream","year":2026,"category":"Campaign","date":"","image":"assets/thumb-what-i-dream.png"},{"title":"ICOCO Package","year":2025,"category":"Package Design","date":"","image":"assets/thumb-icoco.png"},{"title":"FICA","year":2026,"category":"UX/UI","date":"Mar - Jul 2026","image":"assets/thumb-fica.png"},{"title":"Typography Essay","year":2026,"category":"Typography","date":"","image":"assets/thumb-typography.png"},{"title":"KMONG Renewal","year":2026,"category":"UX/UI","date":"","image":"assets/thumb-kmong.png"}];
+const listWorks = [{"title":"착!(Chak!)","year":2026,"category":"UXUI / Campaign","date":"2026.09 - 12","image":"assets/thumb-chak.png"},{"title":"DRIFFIN°","year":2026,"category":"UXUI / Service","date":"2026","image":"assets/thumb-driffin.png"},{"title":"What I Dream","year":2026,"category":"BX / Campaign","date":"2026","image":"assets/thumb-what-i-dream.png"},{"title":"ICOCO Package","year":2025,"category":"BX / Package Design","date":"2025","image":"assets/thumb-icoco.png"},{"title":"FICA","year":2026,"category":"UXUI / Service","date":"2026.03 - 07","image":"assets/thumb-fica.png"},{"title":"Typography Essay","year":2026,"category":"Typography / Editorial","date":"2026","image":"assets/thumb-typography.png"},{"title":"KMONG Renewal","year":2026,"category":"UXUI / Web Redesign","date":"2026","image":"assets/thumb-kmong.png"}];
 // The cube follows the cyclic order shown in the Figma project rail.
 const cubeOrder = ['착!(Chak!)', 'What I Dream', 'FICA', 'ICOCO Package', 'Typography Essay', 'KMONG Renewal', 'DRIFFIN°'];
 const works = cubeOrder.map(title => listWorks.find(work => work.title === title));
@@ -430,9 +430,9 @@ for (const work of listWorks) {
     thumb.append(img);
   }
   const name = document.createElement('b');
-  name.textContent = work.title + ' (' + work.year + ')';
+  name.textContent = work.title;
   const category = document.createElement('span');
-  category.textContent = 'Mobile App / Branding / Campaign / Website';
+  category.textContent = work.category + ', ' + work.date;
   card.append(thumb, name, category);
   cards.append(card);
 }
