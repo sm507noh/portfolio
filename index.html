@@ -307,6 +307,24 @@ main {container-type:inline-size}
  #detail.driffin-open{padding-top:58px}
  #detail.driffin-open header{background:var(--page-bg)}
 }
+/* Kmong case study — scale the 1920-wide composition with the detail pane */
+#detail.km-open{background:#f9f9f9}
+#detail.km-open header{height:calc(100 * var(--unit));margin-bottom:calc(-100 * var(--unit));background:linear-gradient(#f7f7f7,rgba(247,247,247,.88) 40%,transparent);pointer-events:none}
+#detail.km-open header a{pointer-events:auto}
+.km-page{position:relative;container-type:inline-size}
+.km-layout{position:relative;width:100%;aspect-ratio:1920/27170;overflow:hidden;isolation:isolate;background:#f9f9f9}
+.km-layout>*{position:absolute;display:block;margin:0;padding:0;border:none}
+.km-layout p,.km-layout h2{overflow:visible;word-break:keep-all;text-wrap:pretty}
+.km-reveal{background:#212123;cursor:pointer;overflow:hidden;clip-path:inset(0)}
+.km-reveal img{position:absolute;top:36.6667%;left:25.91146%;width:48.17708%;height:auto;clip-path:inset(0)}
+.km-reveal:focus-visible{outline:3px solid #92fa72;outline-offset:-3px}
+@media(max-width:800px){
+ #detail.km-open header{margin:0;height:58px;background:linear-gradient(#f7f7f7 70%,rgba(247,247,247,.95))}
+ .km-layout{touch-action:pan-x pan-y pinch-zoom}
+}
+
+.km-layout h2{white-space:nowrap}
+.km-layout p{overflow-wrap:anywhere}
 </style>
 </head><body>
 <div class="entry-loader" role="status" aria-label="작업 이미지 로딩"><span aria-hidden="true">000</span></div>
@@ -318,7 +336,82 @@ main {container-type:inline-size}
 </main>
 <section id="work"><h1 class="section-title">Works <sup>( 07 )</sup></h1><div class="cards"></div></section><section id="about"><h2 class="section-title">About</h2><div class="about-columns"><div class="profile"><img src="assets/home-portrait.jpg" alt="노승민"><b>노승민　NOH SEUNGMIN</b><span>UXUI / BX / Service Design</span><address><span>Tel.</span><a href="tel:+821092048062">82+ 10-9204-8062</a><span>Email.</span><a href="mailto:sm507noh@gmail.com">sm507noh@gmail.com</a><span>Insta.</span><a href="https://www.instagram.com/seungmin.work/">seungmin.work</a></address></div><div><section class="fact"><strong>툴/스킬</strong><dl><dt>Figma</dt><dd>오토 레이아웃·컴포넌트로 UI 구성, 프로토타입·화면 전환 모션 구현</dd><dt>Photoshop</dt><dd>이미지 보정·합성, 색감과 조명 조정</dd><dt>Illustrator</dt><dd>벡터 로고·아이콘 제작, 인쇄용 파일 정리</dd><dt>Blender</dt><dd>3D 모델링, 재질·조명 설정 및 렌더링</dd><dt>Premiere Pro</dt><dd>컷 편집, 자막 및 사운드 편집</dd><dt>After Effects</dt><dd>키프레임을 활용한 타이포그래피·그래픽 모션 제작</dd><dt>AI</dt><dd>기획안, 웹 인터랙션을 구현·수정, 이미지 생성</dd></dl></section><section class="fact"><strong>학력사항</strong><dl><dt>2025.03 - 2027.02</dt><dd>계원예술대학교 전문학사(졸업 예정)</dd><dt>2023.02</dt><dd>성복고등학교 졸업</dd></dl></section><section class="fact"><strong>수상 경력</strong><dl><dt>2026</dt><dd>제32회 커뮤니케이션 디자인 국제 어워드 입선</dd><dt>2026</dt><dd>2026년도 캡스톤디자인 학과 우수작</dd><dt>2026</dt><dd>2026년도 달란트 경진대회 장려상</dd><dt>2024</dt><dd>제26회 경희대 실기대회 특선</dd><dt>2024</dt><dd>제9회 서울여대 실기대회 입선</dd><dt>2023</dt><dd>제23회 국민대 실기대회 동상</dd><dt>2022</dt><dd>제22회 국민대 실기대회 특선</dd></dl></section><section class="fact"><strong>경력 및 교내 활동</strong><dl><dt>2026.04 -</dt><dd>브릿지 커피 파트타임</dd><dt>2026.03</dt><dd>2학년 1학기 성적 우수 장학금</dd><dt>2025.03 - 2026.10</dt><dd>수지 영원한 미소 보조강사</dd><dt>2025.03</dt><dd>신입생 우수 장학금</dd></dl></section></div></div></section>
 <section id="contact" aria-label="Contact"><a href="mailto:sm507noh@gmail.com">sm507noh@gmail.com</a><a href="tel:+821092048062">82+ 10 9204 8062</a><footer><span>Portfolio</span><span>@2026</span><span>@2026 NOHSM, All rights reserved.</span></footer></section><div id="portal" hidden><div id="box"><div id="rotor">
-<img id="outgoing" alt=""><div id="incoming"><div id="detail" class="project-page" role="main" aria-label="착! 프로젝트 상세" tabindex="-1"><article class="wd" hidden aria-label="What I Dream">
+<img id="outgoing" alt=""><div id="incoming"><div id="detail" class="project-page" role="main" aria-label="착! 프로젝트 상세" tabindex="-1"><article class="km-page" aria-label="크몽 리디자인" hidden><div class="km-layout"><div style="left:0%;top:0%;width:100%;height:3.9749723960250276%;background:rgb(146,250,114)"></div>
+<img style="left:20.304972330729168%;top:0.4811861658078764%;width:59.3902587890625%;height:1.3067049623895841%;" data-km="assets/kmong/31630.png" alt="크몽 리디자인" fetchpriority="high">
+<p style="left:5.2008056640625%;top:0.21420684403077972%;width:6.614583333333334%;height:0.0905410414194859%;color:rgb(0,0,0);font-size:1.0416666666666667cqw;font-weight:400;line-height:1.2000000476837158;letter-spacing:-0.04em;text-align:left;opacity:1;white-space:nowrap;">UIUX DESIGN</p>
+<p style="left:20.304972330729168%;top:0.21420684403077972%;width:1.7708333333333335%;height:0.0905410414194859%;color:rgb(0,0,0);font-size:1.0416666666666667cqw;font-weight:400;line-height:1.2000000476837158;letter-spacing:-0.04em;text-align:left;opacity:1;white-space:nowrap;">2C</p>
+<p style="left:86.81538899739584%;top:0.21420684403077972%;width:8.385416666666668%;height:0.0905410414194859%;color:rgb(0,0,0);font-size:1.0416666666666667cqw;font-weight:400;line-height:1.2000000476837158;letter-spacing:-0.04em;text-align:right;opacity:1;white-space:nowrap;">NOH SEUNGMIN</p>
+<div style="left:0%;top:6.443414726720648%;width:100%;height:7.000368052999632%;background:rgb(12,12,13)"></div>
+<p style="left:37.17997233072917%;top:7.034559599827615%;width:25.625%;height:0.0905410414194859%;color:rgb(145,145,145);font-size:1.0416666666666667cqw;font-weight:400;line-height:1.2000000476837158;letter-spacing:-0.04em;text-align:center;opacity:1;white-space:nowrap;">BACKGROUND</p>
+<h2 style="left:37.17997233072917%;top:7.289988379115168%;width:25.625%;height:0.42252485200153983%;color:rgb(145,249,114);font-size:2.0833333333333335cqw;font-weight:700;line-height:1.440000057220459;letter-spacing:-0.04em;text-align:center;opacity:1;">프리랜서 시장은 성장하지만,<br>탐색 경험은 복잡해지고 있어요</h2>
+<img style="left:50.5133056640625%;top:9.536788766332352%;width:44.27836100260417%;height:2.9954158711354437%;" data-km="assets/kmong/31647.png" alt="크몽 전문가 수 증가와 신규 전문가 연령 분포" loading="lazy">
+<p style="left:87.7008056640625%;top:8.649428942065754%;width:7.5%;height:0.09230769371170308%;color:rgb(78,78,78);font-size:0.8333333333333334cqw;font-weight:500;line-height:1.600000023841858;letter-spacing:-0.04em;text-align:left;opacity:1;white-space:nowrap;">출처 : 크몽 공식 사이트</p>
+<img style="left:0%;top:13.003312476996689%;width:99.99247233072917%;height:0.4416635995583364%;" data-km="assets/kmong/31676.png" alt="" loading="lazy">
+<p style="left:5.2008056640625%;top:13.61133603063365%;width:37.13541666666667%;height:0.0905410414194859%;color:rgb(145,145,145);font-size:1.0416666666666667cqw;font-weight:400;line-height:1.2000000476837158;letter-spacing:-0.04em;text-align:left;opacity:1;white-space:nowrap;">PROBLEMS</p>
+<h2 style="left:5.2008056640625%;top:13.940375409847594%;width:38.54166666666667%;height:0.42252485200153983%;color:rgb(34,34,34);font-size:2.0833333333333335cqw;font-weight:700;line-height:1.440000057220459;letter-spacing:-0.04em;text-align:left;opacity:1;">기존 크몽 서비스의<br>디자인을 분석했어요</h2>
+<p style="left:5.2008056640625%;top:14.410011040712481%;width:37.13541666666667%;height:0.23408170952093177%;color:rgb(145,145,145);font-size:1.0416666666666667cqw;font-weight:500;line-height:1.600000023841858;letter-spacing:-0.04em;text-align:left;opacity:1;">13년만의 개편을 통해 리브랜딩한 크몽 아이덴티티와 달리,<br>내부 앱 인터페이스는 정돈되지 않은 구성이 잔존해 조화롭지 못하고 있습니다.</p>
+<img style="left:35.34088134765625%;top:15.439823334560177%;width:49.65159098307292%;height:11.336147405226352%;" data-km="assets/kmong/31684.png" alt="" loading="lazy">
+<img style="left:5.2008056640625%;top:15.083017921377554%;width:89.55244700113933%;height:11.355441433566433%;" data-km="assets/kmong/31690.png" alt="기존 서비스의 정보 위계, 홈과 검색의 기능 중복, AI 노출 시점 분석" loading="lazy">
+<div style="left:0%;top:31.828777718991535%;width:100%;height:16.421236298652005%;background:rgb(12,12,13)"></div>
+<img style="left:14.871875000000001%;top:4.703717335296282%;width:14.6875%;height:1.0379094589620905%;" data-km="assets/kmong/31717.png" alt="크몽 앱 아이콘" fetchpriority="high">
+<p style="left:37.63254801432292%;top:4.704453439540534%;width:47.708333333333336%;height:0.0905410414194859%;color:rgb(34,34,34);font-size:1.0416666666666667cqw;font-weight:400;line-height:1.2000000476837158;letter-spacing:-0.04em;text-align:left;opacity:1;white-space:nowrap;">OVERVIEW</p>
+<h2 style="left:37.63254801432292%;top:5.0405594405594405%;width:49.114583333333336%;height:0.1765182186234818%;color:rgb(34,34,34);font-size:1.6666666666666667cqw;font-weight:600;line-height:1.5;letter-spacing:-0.04em;text-align:left;opacity:1;white-space:nowrap;">대한민국 NO.1 아웃소싱 플랫폼, 크몽</h2>
+<p style="left:37.63254801432292%;top:5.271255059851239%;width:47.708333333333336%;height:0.46963562928537783%;color:rgb(145,145,145);font-size:1.0416666666666667cqw;font-weight:500;line-height:1.600000023841858;letter-spacing:-0.04em;text-align:left;opacity:1;">크몽은 전문가와 의뢰인을 연결하는 대한민국 대표 아웃소싱 플랫폼으로, 다양한 전문 서비스를 안전하게 거래할 수 있는 디지털 시장을 구축하고 있습니다. 최근 크몽은 리브랜딩과 함께 전문 서비스 플랫폼으로서의 정체성을 강화하고, 기업 고객을 위한 엔터프라이즈 서비스를 별도로 운영하며 B2B 영역까지 확장하고 있습니다. 본 프로젝트는 이러한 성장속에서 모바일 환경의 사용자 경험에 집중하여, 전문 서비스를 처음 이용하는 사용자의 탐색 경험을 개선하는 것을 목표로 합니다</p>
+<p style="left:5.4034423828125%;top:27.284174294343625%;width:40.41666666666667%;height:0.0905410414194859%;color:rgb(145,145,145);font-size:1.0416666666666667cqw;font-weight:400;line-height:1.2000000476837158;letter-spacing:-0.04em;text-align:left;opacity:1;white-space:nowrap;">INSIGHT</p>
+<h2 style="left:5.4034423828125%;top:27.613213673557567%;width:25.9375%;height:0.42252485200153983%;color:rgb(34,34,34);font-size:2.0833333333333335cqw;font-weight:700;line-height:1.440000057220459;letter-spacing:-0.04em;text-align:left;opacity:1;">사용자는 전문가를 찾고 있지만,<br>전문가처럼 탐색하지 않습니다</h2>
+<p style="left:5.4034423828125%;top:28.082849304422457%;width:40.41666666666667%;height:0.3518586694031548%;color:rgb(145,145,145);font-size:1.0416666666666667cqw;font-weight:500;line-height:1.600000023841858;letter-spacing:-0.04em;text-align:left;opacity:1;">대부분의 의뢰인은 필요한 결과물은 알고 있지만 어떤 서비스를 선택해야 하는지는 알지 못합니다.<br>따라서 크몽은 전문가를 단순히 나열하는 플랫폼이 아니라, 사용자의 목적에 맞는 전문가를 쉽고<br>빠르게 찾도록 돕는 플랫폼이 되도록 리디자인합니다.</p>
+<img style="left:35.57444254557292%;top:29.223408170776594%;width:29.166666666666668%;height:1.4722119985277882%;" data-km="assets/kmong/31728.png" alt="정보 위계 재설정" loading="lazy">
+<img style="left:65.7989501953125%;top:28.28487302171513%;width:29.166666666666668%;height:1.4722119985277882%;" data-km="assets/kmong/31856.png" alt="홈과 검색의 역할 분리 및 탐색 과정 개선" loading="lazy">
+<img style="left:65.7989501953125%;top:29.830695620169305%;width:29.166666666666668%;height:1.4722119985277882%;" data-km="assets/kmong/31987.png" alt="AI 어시스턴트를 탐색 흐름에 통합" loading="lazy">
+<div style="left:50%;top:36.68752300331248%;width:0.10416666666666667%;height:1.1041589988958411%;background:linear-gradient(transparent,#91f972)"></div>
+<img style="left:5.18463134765625%;top:49.10948067146669%;width:84.19342041015625%;height:2.8202672122285612%;" data-km="assets/kmong/32131.png" alt="디자인 키워드 Clear, Easy, Guided" loading="lazy">
+<p style="left:5.208333333333334%;top:53.235778200306086%;width:6.770833333333334%;height:0.0905410414194859%;color:rgb(33,33,33);font-size:1.0416666666666667cqw;font-weight:400;line-height:1.2000000476837158;letter-spacing:-0.04em;text-align:left;opacity:1;white-space:nowrap;">UI ELEMENTS</p>
+<img style="left:5.208333333333334%;top:53.81958502024292%;width:78.37270100911459%;height:1.8936039289657711%;" data-km="assets/kmong/32151.png" alt="프리텐다드 서체와 글자 크기 체계" loading="lazy">
+<img style="left:20.320536295572918%;top:65.95991385259478%;width:13.754477500915527%;height:2.1071860910471107%;" data-km="assets/kmong/32172.png" alt="서비스 탐색 와이어프레임" loading="lazy">
+<img style="left:50.69183349609375%;top:65.95991385259478%;width:13.754477500915527%;height:2.1071860910471107%;" data-km="assets/kmong/32308.png" alt="검색 화면 설계" loading="lazy">
+<p style="left:5.18463134765625%;top:65.12429264638632%;width:6.302083333333334%;height:0.0905410414194859%;color:rgb(145,145,145);font-size:1.0416666666666667cqw;font-weight:400;line-height:1.2000000476837158;letter-spacing:-0.04em;text-align:left;opacity:1;white-space:nowrap;">WIREFRAME</p>
+<img style="left:0%;top:47.808359403754146%;width:99.97629801432292%;height:0.7706684762605815%;" data-km="assets/kmong/32412.png" alt="" loading="lazy">
+<img style="left:4.088541666666667%;top:32.58732273072322%;width:91.82790120442709%;height:3.6654807979849098%;" data-km="assets/kmong/32425.png" alt="탐색과 소통 방식에 따른 유사 서비스 비교" loading="lazy">
+<img style="left:5.169881184895834%;top:8.318534236117502%;width:44.28558349609375%;height:3.1724110850087412%;" data-km="assets/kmong/32513.png" alt="고용 구조 변화와 프리랜서 시장의 확대" loading="lazy">
+<img style="left:4.937642415364584%;top:37.676173025165625%;width:89.58333333333334%;height:5.340021306818182%;" data-km="assets/kmong/32575.png" alt="전문가와 의뢰인 페르소나" loading="lazy">
+<img style="left:4.062398274739584%;top:44.34445950841921%;width:89.56715901692709%;height:2.1793499982747515%;" data-km="assets/kmong/32777.png" alt="리디자인 정보 구조도" loading="lazy">
+<img style="left:5.16845703125%;top:56.63887099742363%;width:89.59950764973959%;height:4.151066347304012%;" data-km="assets/kmong/32784.png" alt="크몽 그린과 블랙, 색상 팔레트와 아이콘" loading="lazy">
+<button class="km-reveal" aria-label="크몽 워드마크 모션 다시 보기" style="left:0%;top:69.09814075726905%;width:100%;height:3.9749723960250276%;"><img alt="kmong" data-km="assets/kmong/37737.png" loading="lazy"></button>
+<img style="left:0%;top:92.49473799227088%;width:99.97629801432292%;height:7.5052620077291134%;" data-km="assets/kmong/32842.jpg" alt="크몽 리디자인 최종 목업 · 노승민 · 2026.06.10" loading="lazy">
+<img style="left:5.134785970052084%;top:65.95991385259478%;width:13.754477500915527%;height:2.1071860910471107%;" data-km="assets/kmong/32855.png" alt="홈 와이어프레임" loading="lazy">
+<img style="left:35.506184895833336%;top:65.95991385259478%;width:13.754477500915527%;height:2.1071860910471107%;" data-km="assets/kmong/33111.png" alt="홈 상세 와이어프레임" loading="lazy">
+<img style="left:65.87758382161459%;top:65.95991385259478%;width:13.754477500915527%;height:2.1071860910471107%;" data-km="assets/kmong/33304.png" alt="AI 의뢰 화면 설계" loading="lazy">
+<img style="left:81.063232421875%;top:65.95991385259478%;width:13.754477500915527%;height:2.1071860910471107%;" data-km="assets/kmong/33336.png" alt="의뢰 결과 화면 설계" loading="lazy">
+<p style="left:29.556986490885418%;top:73.99470635130864%;width:42.60416666666667%;height:1.5193228052958523%;color:rgb(146,250,114);font-size:13.541666666666668cqw;font-weight:700;line-height:1.600000023841858;letter-spacing:-0.04em;text-align:left;opacity:0.15000000596046448;white-space:nowrap;">CLEAR</p>
+<p style="left:47.44791666666667%;top:74.7839356253241%;width:49.16666666666667%;height:1.5193228052958523%;color:rgb(146,250,114);font-size:13.541666666666668cqw;font-weight:700;line-height:1.600000023841858;letter-spacing:-0.04em;text-align:left;opacity:0.15000000596046448;white-space:nowrap;">GUIDED</p>
+<p style="left:5.208333333333334%;top:75.187307345503%;width:30.625%;height:0.0905410414194859%;color:rgb(145,145,145);font-size:1.0416666666666667cqw;font-weight:400;line-height:1.2000000476837158;letter-spacing:-0.04em;text-align:left;opacity:1;white-space:nowrap;">HOME</p>
+<h2 style="left:5.208333333333334%;top:75.51634672471694%;width:32.03125%;height:0.42252485200153983%;color:rgb(34,34,34);font-size:2.0833333333333335cqw;font-weight:700;line-height:1.440000057220459;letter-spacing:-0.04em;text-align:left;opacity:1;">전문가가 아닌 초보자도<br>빠르고 쉽게</h2>
+<p style="left:5.208333333333334%;top:75.98598235558183%;width:30.625%;height:0.46963562928537783%;color:rgb(145,145,145);font-size:1.0416666666666667cqw;font-weight:500;line-height:1.600000023841858;letter-spacing:-0.04em;text-align:left;opacity:1;">기존 홈 화면의 모호한 정보 구조를 정리하고, 카테고리 중심 탐색 대신 큐레이션 중심의 경험으로 개선했습니다.<br>불필요한 카테고리 영역을 제거하고, 인기 서비스와 가입 시 선택한 관심 카테고리를 기반으로 개인화된 추천 섹션을 제공합니다.</p>
+<p style="left:39.756978352864586%;top:78.82059428882283%;width:14.635416666666668%;height:0.0905410414194859%;color:rgb(145,145,145);font-size:1.0416666666666667cqw;font-weight:400;line-height:1.2000000476837158;letter-spacing:-0.04em;text-align:left;opacity:1;white-space:nowrap;">HOME, SEARCH</p>
+<h2 style="left:39.756978352864586%;top:79.14963366803678%;width:16.041666666666668%;height:0.42252485200153983%;color:rgb(34,34,34);font-size:2.0833333333333335cqw;font-weight:700;line-height:1.440000057220459;letter-spacing:-0.04em;text-align:left;opacity:1;">찾아보는 경험에서<br>발견하는 경험으로</h2>
+<p style="left:65.625%;top:79.1702446393507%;width:29.583333333333336%;height:0.46963562928537783%;color:rgb(145,145,145);font-size:1.0416666666666667cqw;font-weight:500;line-height:1.600000023841858;letter-spacing:-0.04em;text-align:left;opacity:1;">홈은 사용자의 관심사와 상황에 맞는 서비스를 발견하는 공간으로, 검색은 원하는 서비스를 빠르게 찾는 공간으로 역할을 재정의했습니다.<br> 또한 검색 과정에 AI를 적극 활용하여 사용자가 정확한 키워드나 전문 용어를 모르더라도 의도에 맞는 결과를 쉽게 찾고 비교할 수 있도록 개선했습니다.</p>
+<p style="left:5.208333333333334%;top:89.50777511786222%;width:30.625%;height:0.0905410414194859%;color:rgb(145,145,145);font-size:1.0416666666666667cqw;font-weight:400;line-height:1.2000000476837158;letter-spacing:-0.04em;text-align:left;opacity:1;white-space:nowrap;">AI</p>
+<h2 style="left:5.208333333333334%;top:89.83681449707616%;width:32.03125%;height:0.20905411221501055%;color:rgb(34,34,34);font-size:2.0833333333333335cqw;font-weight:700;line-height:1.440000057220459;letter-spacing:-0.04em;text-align:left;opacity:1;white-space:nowrap;">모르는 것은 AI가, 결정은 사용자가</h2>
+<p style="left:5.208333333333334%;top:90.09297938815452%;width:38.543701171875%;height:0.3518586694031548%;color:rgb(145,145,145);font-size:1.0416666666666667cqw;font-weight:500;line-height:1.600000023841858;letter-spacing:-0.04em;text-align:left;opacity:1;">전문 지식이 없는 사용자도 원하는 서비스를 쉽게 찾을 수 있도록 AI 기반 의뢰 흐름을 설계했습니다.<br>전문 용어 대신 상황과 목적을 예시로 제시하고, 중요 항목과 예산 설정 단계를 통합하여 더 적은 <br>화면으로 빠르게 의뢰를 등록할 수 있도록 개선했습니다.</p>
+<p style="left:5.208333333333334%;top:73.20549145436348%;width:35.10416666666667%;height:1.5193228052958523%;color:rgb(146,250,114);font-size:13.541666666666668cqw;font-weight:700;line-height:1.600000023841858;letter-spacing:-0.04em;text-align:left;opacity:0.15000000596046448;white-space:nowrap;">EASY</p>
+<img style="left:7.708333333333334%;top:78.55486002484358%;width:28.854166666666668%;height:4.272563374125874%;" data-km="assets/kmong/33394.png" alt="추천 서비스와 홈 화면" loading="lazy">
+<img style="left:35.74656168619792%;top:79.90677907618698%;width:28.854166666666668%;height:3.7246963562753037%;" data-km="assets/kmong/33395.png" alt="맞춤 검색 화면" loading="lazy">
+<img style="left:70.78114827473959%;top:85.68644759845418%;width:27.760416666666668%;height:6.128082443871918%;" data-km="assets/kmong/33396.png" alt="AI 의뢰 결과 확인" loading="lazy">
+<img style="left:69.78546142578125%;top:89.0717300791314%;width:29.4915771484375%;height:2.8728405640412222%;" data-km="assets/kmong/33411.png" alt="" loading="lazy">
+<img style="left:1.71875%;top:85.68932301251381%;width:27.760416666666668%;height:3.6510857563489143%;" data-km="assets/kmong/33412.png" alt="AI로 의뢰 시작하기" loading="lazy">
+<img style="left:24.809061686197918%;top:85.68932301251381%;width:27.760416666666668%;height:3.6510857563489143%;" data-km="assets/kmong/33454.png" alt="의뢰 내용 입력" loading="lazy">
+<img style="left:47.79520670572917%;top:85.68932301251381%;width:27.760416666666668%;height:3.6510857563489143%;" data-km="assets/kmong/33479.png" alt="맞춤 서비스 추천" loading="lazy">
+<img style="left:63.7847900390625%;top:80.7108311096798%;width:28.802083333333336%;height:4.273799802171513%;" data-km="assets/kmong/33527.png" alt="서비스 탐색 결과" loading="lazy">
+<p style="left:5.18463134765625%;top:61.729205003765784%;width:1.71875%;height:0.0905410414194859%;color:rgb(33,33,33);font-size:1.0416666666666667cqw;font-weight:400;line-height:1.2000000476837158;letter-spacing:-0.04em;text-align:left;opacity:1;white-space:nowrap;">(3)</p>
+<p style="left:12.760416666666668%;top:61.729205003765784%;width:3.072916666666667%;height:0.0905410414194859%;color:rgb(33,33,33);font-size:1.0416666666666667cqw;font-weight:400;line-height:1.2000000476837158;letter-spacing:-0.04em;text-align:left;opacity:1;white-space:nowrap;">UI KIT</p>
+<img style="left:5.18463134765625%;top:62.11124401913876%;width:21.614583333333336%;height:2.0716280019322784%;" data-km="assets/kmong/33532.png" alt="홈 배너와 내비게이션" loading="lazy">
+<img style="left:27.690836588541668%;top:62.1285540117777%;width:22.1044921875%;height:2.045835537817446%;" data-km="assets/kmong/33535.png" alt="카테고리 및 검색 UI" loading="lazy">
+<img style="left:50.540059407552086%;top:62.1285540117777%;width:21.614583333333336%;height:2.059677062246964%;" data-km="assets/kmong/33692.png" alt="서비스 카드" loading="lazy">
+<img style="left:73.17708333333334%;top:62.1285540117777%;width:21.614583333333336%;height:1.0526315789473684%;" data-km="assets/kmong/33719.png" alt="크몽 검색 어시스턴트" loading="lazy">
+<img style="left:34.986572265625%;top:73.66997722672065%;width:30.291951497395836%;height:3.7693227824806774%;" data-km="assets/kmong/33764.png" alt="새로운 크몽 홈 화면" loading="lazy">
+<img style="left:10.9375%;top:0.07809984012697829%;width:78.125%;height:4.140596245859404%;" data-km="assets/kmong/34069.png" alt="크몽 앱 홈 화면을 보여주는 두 대의 스마트폰" fetchpriority="high">
+<img style="left:73.17708333333334%;top:63.30168700542878%;width:12.5%;height:0.8833271991166728%;" data-km="assets/kmong/34070.png" alt="크몽 그래픽" loading="lazy"></div></article>
+<article class="wd" hidden aria-label="What I Dream">
 <h1><img data-dream="cover" alt="What I Dream — Brand Experience Design" width="1920" height="1200" fetchpriority="high"></h1>
 <dl class="wd-meta"><div><dt>Brand</dt><dd>Polo Ralph Lauren</dd></div><div><dt>Campaign</dt><dd>WHAT I DREAM</dd></div><div><dt>Category</dt><dd>Brand Experience Design</dd></div><div><dt>Year</dt><dd>2026.09 -12</dd></div></dl>
 <div class="wd-in">
@@ -415,6 +508,7 @@ const works = listWorks;
 works[0].route='#chak';
 works[1].route='#driffin';
 works[2].route='#what-i-dream';
+works[4].route='#kmong';
 
 
 const stage = document.querySelector('main');
@@ -632,11 +726,32 @@ for(const button of dreamPage.querySelectorAll('button')){
     }
   });
 }
+const kmPage=detail.querySelector('.km-page');
+const kmReveal=kmPage.querySelector('.km-reveal');
+function replayKm(){
+ const mark=kmReveal.querySelector('img');
+ if(reduced.matches || !mark.animate)return;
+ mark.getAnimations().forEach(anim=>anim.cancel());
+ mark.animate([{transform:'translateY(138%)',clipPath:'inset(0 0 100% 0)'},{transform:'translateY(0)',clipPath:'inset(0)'}],{duration:850,easing:'cubic-bezier(.16,1,.3,1)'});
+}
+kmReveal.addEventListener('click',replayKm);
+if('IntersectionObserver' in window){
+ const kmObserver=new IntersectionObserver(entries=>{
+  if(entries.some(e=>e.isIntersecting))replayKm();
+ },{root:detail,threshold:.3});
+ kmObserver.observe(kmReveal);
+}
 function showRoute(animate) {
   cancelAnimationFrame(routeFrame);
   const index=works.findIndex(work=>work.route===location.hash);
   const open=index>=0;
   const driffin=index===1;
+  const kmong=index===4;
+  detail.classList.toggle('km-open',kmong);
+  kmPage.hidden=!kmong;
+  if(kmong){
+    for(const image of kmPage.querySelectorAll('img[data-km]:not([src])')) image.src=image.dataset.km;
+  }
   detail.classList.toggle('driffin-open',driffin);
   const previousFrame=detail.querySelector('.driffin-view');
   if(!driffin) previousFrame?.remove();
@@ -661,8 +776,8 @@ function showRoute(animate) {
   detail.classList.toggle('dream-open',dream);
   detail.setAttribute('aria-label',works[index].title+' 프로젝트 상세');
   dreamPage.hidden=!dream;
-  detail.querySelector('.chak-detail').hidden=dream||driffin;
-  detail.querySelector('.site-footer').hidden=dream||driffin;
+  detail.querySelector('.chak-detail').hidden=dream||driffin||kmong;
+  detail.querySelector('.site-footer').hidden=dream||driffin||kmong;
   if(driffin && !previousFrame){
     const view=document.createElement('iframe');
     view.className='driffin-view';
